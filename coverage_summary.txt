@@ -1,0 +1,7 @@
+File 'algorithms.cpp'
+Lines executed:100.00% of 23
+Branches executed:100.00% of 38
+Taken at least once:84.21% of 38
+Calls executed:83.87% of 31
+Creating 'algorithms.cpp.gcov'
+
