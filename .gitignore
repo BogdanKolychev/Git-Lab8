@@ -1,0 +1,6 @@
+*.o
+*.exe
+*.gcno
+*.gcda
+*.gcov
+coverage_full.txt
